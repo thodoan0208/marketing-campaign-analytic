@@ -1,0 +1,9 @@
+channel_name,campaign_name,spend_usd,net_revenue_usd,orders,new_customers,ctr_pct,cpc_usd,session_cvr_pct,roas,paid_cac_usd,contribution_usd
+Google Ads,Search - Brand,40612.42,437759.18,4467,2627,6.52,0.72,9.42,10.78,15.46,188855.98
+Organic,Organic - Direct,0.0,263697.28,2697,1537,,,9.92,,,137961.39
+Meta Ads,Meta - Retargeting,35975.0,296479.55,3038,733,4.69,0.9,9.01,8.24,49.08,119139.77
+Email,Email - Lifecycle,0.0,211100.73,2183,544,,,11.62,,,110419.48
+Google Ads,Search - Nonbrand,61121.42,259498.6,2643,1533,3.6,1.19,6.13,4.25,39.87,74830.58
+Meta Ads,Meta - Prospecting,39209.44,197217.48,2040,1175,2.21,0.84,5.22,5.03,33.37,64095.67
+TikTok Ads,TikTok - Prospecting,35173.15,186315.4,1939,1166,2.0,0.66,4.3,5.3,30.17,62505.15
+TikTok Ads,TikTok - Creative B,30556.24,111351.64,1150,669,1.68,0.82,3.68,3.64,45.67,27671.59

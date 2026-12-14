@@ -1,0 +1,16 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad=.25,nodesep=.35,ranksep=.42,label="Marketing analytics | synthetic data pipeline",labelloc=t,fontsize=19,fontname="Arial"];
+ node [shape=box,style="rounded,filled",fillcolor="#E9F1FA",color="#637E9C",fontname="Arial",fontsize=11,margin=".18,.12"];
+ edge [color="#637E9C",arrowsize=.7,fontname="Arial",fontsize=10];
+ {rank=same; ads [label="Paid ads\nGoogle / Meta / TikTok"]; sessions [label="Web sessions\nPaid / Email / Organic"]; orders [label="Orders\nRevenue / refunds / COGS"];}
+ ads -> ingest; sessions -> ingest; orders -> ingest;
+ ingest [label="Python generator + CSV extraction\nSeed 42 | fictional data"];
+ ingest -> warehouse;
+ warehouse [label="SQLite star schema\nConformed dimensions + constrained facts"];
+ warehouse -> transform; warehouse -> qa;
+ qa [label="Quality tests\nPK / FK / funnel / reconciliation",fillcolor="#DCEFE5"];
+ qa -> transform [label="validated",style=dashed];
+ transform [label="Aggregate facts separately\nDaily date × campaign mart"];
+ transform -> bi; transform -> notebook; warehouse -> cohort;
+ {rank=same; bi [label="Power BI specification\nMeasures + 3 pages",fillcolor="#DCEFE5"]; notebook [label="Python analysis\nCharts + business brief",fillcolor="#DCEFE5"]; cohort [label="SQL customer cohort\nSeparate grain",fillcolor="#DCEFE5"];}
+}

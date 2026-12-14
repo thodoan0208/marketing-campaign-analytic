@@ -1,0 +1,7 @@
+Python 3.12.16
+SQLite 3.53.1
+pandas 2.2.3
+numpy 2.3.5
+matplotlib 3.10.8
+Notebook verification: all code cells executed locally; not live Colab.
+Power BI Desktop: unavailable; DAX specification untested.

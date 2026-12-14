@@ -1,0 +1,8 @@
+digraph G {
+ graph [rankdir=LR,bgcolor="white",pad=.2,label="Conformed dimensions and facts",labelloc=t,fontname="Arial",fontsize=17];
+ node [shape=box,style="rounded,filled",fillcolor="#E6EFF9",fontname="Arial",fontsize=11];
+ edge [color="#7891AA",arrowsize=.6];
+ date [label="dim_date\nPK date_key"]; channel [label="dim_channel\nPK channel_id"]; campaign [label="dim_campaign\nPK campaign_id\nFK channel_id"]; customer [label="dim_customer\nPK customer_id"];
+ ads [label="fact_ads_daily\nPK date_key + campaign_id",fillcolor="#D9EDE5"]; session [label="fact_sessions\nPK session_id",fillcolor="#D9EDE5"]; ord [label="fact_orders\nPK order_id\nUnique session_id",fillcolor="#D9EDE5"];
+ channel -> campaign; campaign -> ads; campaign -> session; campaign -> ord; date -> ads; date -> session; date -> ord; customer -> session; customer -> ord; session -> ord [style=dashed,label="0 or 1"];
+}

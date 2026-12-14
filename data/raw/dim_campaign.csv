@@ -1,0 +1,9 @@
+campaign_id,channel_id,campaign_name,objective
+101,1,Search - Brand,conversion
+102,1,Search - Nonbrand,conversion
+201,2,Meta - Prospecting,acquisition
+202,2,Meta - Retargeting,conversion
+301,3,TikTok - Prospecting,acquisition
+302,3,TikTok - Creative B,acquisition
+401,4,Email - Lifecycle,retention
+501,5,Organic - Direct,organic
